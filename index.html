@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="wrap">
+<header>
+    <h1>Rock</h1>
+</header>
+  <div class="page">
+    <section class="products"> <!-- Section is like Div -->
+      <div class="card">
+        <div class="img-box">
+            <img src="./img/download-removebg-preview (1).png" alt="Geo Stone">
+        </div>
+        <div class="info">
+          <div class="name">Amethyst Geode</div>
+          <div class="desc">A stunning natural amethyst geode with deep violet crystal clusters. Formed over millions of years in volcanic rock, each piece is completely unique. Perfect as a decorative centrepiece or meaningful gift. Approx. 10–14 cm wide.</div>
+          <div class="footer">
+            <span class="price">€48.99</span>
+            <button type="button" class="button-cart" onclick="addToCart('Amethyst Geode', 48)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="./img/550806_bd7b5-removebg-preview.png" alt="Normal Stone">
+        </div>
+        <div class="info">
+          <div class="name">Stone Collection</div>
+          <div class="desc">Smooth, naturally tumbled river pebbles in warm grey and brown tones. Collected from glacial riverbeds, ideal for landscaping, zen gardens, aquariums, or meditation. Sold per 1 kg bag.</div>
+          <div class="footer">
+            <span class="price">€11.99</span>
+            <button  type="button" class="button-cart" onclick="addToCart('River Pebbles (1kg)', 12)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="img-box">
+          <img src="./img/moss-rock-boulder-large-rock-stone-landsacping-houston-tx-77099-400x225.jpeg-removebg-preview.png" alt="Boulder">
+        </div>
+        <div class="info">
+          <div class="name">Sandstone Boulder</div>
+          <div class="desc">A large, weather-worn sandstone boulder with striking natural layering. One-of-a-kind — great for garden landscapes, driveways, or outdoor art. Weight approx. 40–80 kg. Local delivery available.</div>
+          <div class="footer">
+            <span class="price">€134.99</span>
+            <button type="button" class="button-cart" onclick="addToCart('Sandstone Boulder', 135)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <aside class="cart">
+      <h2>Cart List</h2>
+      <div id="cart-empty">Your cart is empty.</div>
+      <ul id="cart-items"></ul>
+      <div id="cart-total"><span>Total</span><span id="total-price"> €0.00</span></div>
+    </aside>
+  </div>
+  <div class="actions">
+    <button type="button" class="button-bottom" onclick="toast('Opening full catalogue…')">Button to Description</button>
+    <button type="button" class="button-bottom button-charity" onclick="toast('Thank you for your generosity!')">Button to Charity</button>
+  </div>
+</div>
+<div id="toast"></div>
+</body>
+</html>
